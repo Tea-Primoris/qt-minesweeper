@@ -1,0 +1,9 @@
+<RCC>
+  <qresource>
+    <file>images/flag.png</file>
+    <file>images/happy.png</file>
+    <file>images/neutral.png</file>
+    <file>images/sad.png</file>
+    <file>images/Sticky_proj_red.png</file>
+  </qresource>
+</RCC>
